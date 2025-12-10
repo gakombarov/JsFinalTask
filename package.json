@@ -1,0 +1,38 @@
+{
+  "name": "rpg-game",
+  "version": "1.0.0",
+  "description": "Финальное задание для курса по JS",
+  "keywords": [
+    "[\"warrior\"",
+    "\"wizard\"",
+    "\"bowman\"]"
+  ],
+  "homepage": "https://github.com/gakombarov/JsFinalTask#readme",
+  "bugs": {
+    "url": "https://github.com/gakombarov/JsFinalTask/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gakombarov/JsFinalTask.git"
+  },
+  "license": "ISC",
+  "author": "gakombarov",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "babel src -d dist",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0"
+  },
+  "dependencies": {
+    "core-js": "^3.47.0"
+  }
+}
